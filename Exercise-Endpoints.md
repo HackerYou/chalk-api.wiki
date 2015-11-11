@@ -1,5 +1,5 @@
 ###`/v1/exercise`
-<strong>GET</strong> _Return all exercises
+<strong>GET</strong> _Return all exercises_
 
 Params | Value | Description
 ------ | ---- | ------
