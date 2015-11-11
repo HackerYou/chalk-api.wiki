@@ -5,9 +5,30 @@ Params | Value | Description
 ------ | ---- | ------
 `token` : string | `token` | Token received from authentication.
 
+###`/v1/exercise`
+<strong>POST</strong> _Create exercise_
 
-app.get('/v1/exercise',api.exercise.getExercises);
-app.post('/v1/exercise',api.exercise.createExercise);
-app.get('/v1/exercise/:exerciseId',app.exercise.getExercise);
-app.put('/v1/exercise/:exerciseId',app.exercise.updateExercise);
-app.delete('/v1/exercise/:exerciseId',app.exercise.removeExercise);
+Params | Value | Description
+------ | ---- | ------
+`token` : string | `token` | Token received from authentication.
+
+###`/v1/exercise/:exerciseId`
+<strong>GET</strong> _Get specific exercise_
+
+Params | Value | Description
+------ | ---- | ------
+`token` : string | `token` | Token received from authentication.
+
+###`/v1/exercise/:exerciseId`
+<strong>PUT</strong> _Update specific exercise_
+
+Params | Value | Description
+------ | ---- | ------
+`token` : string | `token` | Token received from authentication.
+
+###`/v1/exercise/:exerciseId`
+<strong>DELETE</strong> _Update specific exercise_
+
+Params | Value | Description
+------ | ---- | ------
+`token` : string | `token` | Token received from authentication.
