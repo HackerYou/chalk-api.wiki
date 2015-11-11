@@ -1,0 +1,53 @@
+###`/v1/course`
+<strong>GET</strong> _Return all courses_
+
+Params | Value | Description
+------ | ---- | ------
+`token` : string | `token` | Token received from authentication.
+
+###`/v1/course`
+<strong>POST</strong> _Create course_
+
+Params | Value | Description
+------ | ---- | ------
+`token` : string | `token` | Token received from authentication.
+
+###`/v1/course/:courseId`
+<strong>GET</strong> _Get specific course_
+
+Params | Value | Description
+------ | ---- | ------
+`token` : string | `token` | Token received from authentication.
+
+
+###`/v1/course/:courseId`
+<strong>PUT</strong> _Update specific course_
+
+Params | Value | Description
+------ | ---- | ------
+`token` : string | `token` | Token received from authentication.
+
+
+###`/v1/course/:courseId`
+<strong>DELETE</strong> _Delete specific course_
+
+Params | Value | Description
+------ | ---- | ------
+`token` : string | `token` | Token received from authentication.
+
+
+###`/v1/course/:courseId/lesson/:lessonId`
+<strong>PUT</strong> _Add lesson to course_
+
+Params | Value | Description
+------ | ---- | ------
+`token` : string | `token` | Token received from authentication.
+
+DELETE `/v1/course/:courseId/lesson/:lessonId`
+
+###`/v1/course/:courseId/lesson/:lessonId`
+<strong>DELETE</strong> _Remove lesson to course_
+
+Params | Value | Description
+------ | ---- | ------
+`token` : string | `token` | Token received from authentication.
