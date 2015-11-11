@@ -46,7 +46,7 @@ Params | Value | Description
 DELETE `/v1/course/:courseId/lesson/:lessonId`
 
 ###`/v1/course/:courseId/lesson/:lessonId`
-<strong>DELETE</strong> _Remove lesson to course_
+<strong>DELETE</strong> _Remove lesson from course_
 
 Params | Value | Description
 ------ | ---- | ------
