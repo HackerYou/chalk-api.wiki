@@ -12,13 +12,6 @@ Params | Value | Description
 ------ | ---- | ------
 `token` : string | `token` | Token received from authentication.
 
-###`/v1/course`
-<strong>GET</strong> _Return all courses_
-
-Params | Value | Description
------- | ---- | ------
-`token` : string | `token` | Token received from authentication.
-
 ###`/v1/course/template/:templateId`
 <strong>GET</strong> _Get specific course template_
 
@@ -26,6 +19,12 @@ Params | Value | Description
 ------ | ---- | ------
 `token` : string | `token` | Token received from authentication.
 
+###`/v1/course`
+<strong>GET</strong> _Return all courses_
+
+Params | Value | Description
+------ | ---- | ------
+`token` : string | `token` | Token received from authentication.
 
 ###`/v1/course`
 <strong>POST</strong> _Create course_
