@@ -1,4 +1,12 @@
 ###`/v1/user`
+<strong>POST</strong> _Create user_
+
+Query | Value | Description
+------ | ---- | ------
+`email` : string | `example@example.com` | Email to send user invite to
+
+
+###`/v1/user`
 <strong>GET</strong> _Get all users_
 
 ###`/v1/user/:id`
@@ -6,5 +14,7 @@
 
 Params | Value | Description
 ------ | ---- | ------
-`id` : string | `user id` | User id for user.
+`id` : string | `35467c65fg87ds235464g87h6` | User id for user.
+
+
 
