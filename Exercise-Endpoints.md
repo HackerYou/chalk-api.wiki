@@ -1,3 +1,6 @@
+##Authentication
+All routes require you to be authorized. Make a `GET` request to `/v1/user/authenticate` to get your token. Ever authenticated route requires a `x-access-token` header with your token sent.
+
 ###`/v1/exercise`
 <strong>GET</strong> _Return all exercises_
 
