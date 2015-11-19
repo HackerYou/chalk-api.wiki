@@ -1,10 +1,12 @@
+##Authentication
+All routes require you to be authorized. Make a get request to `/v1/user/authenticate` to get your token. Ever authenticated route requires a `x-access-token` header with your token sent.
+
 ###`/v1/user`
 <strong>POST</strong> _Create user_
 
 Query | Value | Description
 ------ | ---- | ------
 `email` : string | `example@example.com` | Email to send user invite to
-
 
 ###`/v1/user`
 <strong>GET</strong> _Get all users_
