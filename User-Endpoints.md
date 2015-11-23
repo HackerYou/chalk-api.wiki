@@ -62,13 +62,65 @@ Also supports a common separated list or emails
     usersAdded: 3 
 }
 ```
+
+***
+
 ###`/v1/user`
 <strong>GET</strong> _Get all users_
+
+***Response***
+```
+{
+  "user": [
+    {
+      "_id": "564e3513d127f403a3d5bbc9",
+      "firstName": "Sally",
+      "lastName" : "Hacker"
+      "email": "test@hackeryou.com",
+      "created_at": 1447965971802,
+      "courses": [568fahjk1237e113b56acc]
+    },
+    {
+      "_id": "564e3514d127f403a3d5bbca",
+      "firstName" : "Sam",
+      "lastName" : "Hull"
+      "email": "example@hackeryou.com",
+      "created_at": 1447965972694,
+      "courses": [534144e113b56a5cc,535129c5e03a3872852]
+    },
+    {
+      "_id": "564e37b7529c5e03a3872852",
+      "firstName": "Ryan",
+      "lastName": "Christiani",
+      "email": "ryan@test.com",
+      "courses": [5723872ag28521431af,567a8fh8a7169832]
+    }
+  ]
+}
+```
+
+***
 
 ###`/v1/user/:id`
 <strong>GET</strong> _Get user by id_
 
 Params | Value | Description
 ------ | ---- | ------
-`id` : string | `35467c65fg87ds235464g87h6` | User id for user.
+`id` : string | `564e3514d127f403a3d5bbca` | User id for user.
+
+***Response***
+
+```
+{
+  "user": {
+      "_id": "564e3514d127f403a3d5bbca",
+      "firstName" : "Sam",
+      "lastName" : "Hull"
+      "email": "example@hackeryou.com",
+      "created_at": 1447965972694,
+      "courses": [534144e113b56a5cc,535129c5e03a3872852]
+    }
+}
+```
+
 
