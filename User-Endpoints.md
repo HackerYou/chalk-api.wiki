@@ -40,6 +40,10 @@ All routes require you to be authorized. Make a `GET` request to `/v1/user/authe
 ###`/v1/user`
 <strong>POST</strong> _Create user_
 
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
 ***Request***
 
 ```
@@ -68,6 +72,10 @@ Also supports a common separated list or emails
 
 ###`/v1/user`
 <strong>GET</strong> _Get all users_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
 
 ***Response***
 ```
@@ -105,6 +113,10 @@ Also supports a common separated list or emails
 ###`/v1/user/:id`
 <strong>GET</strong> _Get user by id_
 
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
 Params | Value | Description
 ------ | ---- | ------
 `id` : string | `564e3514d127f403a3d5bbca` | User id for user.
@@ -128,6 +140,10 @@ Params | Value | Description
 
 ###`/v1/user/:id`
 <strong>PUT</strong> _Update user by id and return updated user_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
 
 Params | Value | Description
 ------ | ---- | ------
@@ -164,6 +180,10 @@ Params | Value | Description
 
 ###`/v1/user/:id`
 <strong>DELETE</strong> _Delete user by id_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
 
 Params | Value | Description
 ------ | ---- | ------
