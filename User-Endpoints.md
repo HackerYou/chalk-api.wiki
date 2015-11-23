@@ -1,5 +1,5 @@
 ###`/v1/user/authenticate`
-<strong>GET</strong> _Authenticate user and return token_
+<strong>GET</strong> _Authenticate user id and return token_
 
 Query | Value | Description
 ------ | ---- | ------
@@ -10,9 +10,10 @@ Query | Value | Description
 ```
 //Success
 {
-  "success": true,
-  "message": "Authentication successful",
-  "token": "eyJ0eXAiOiJKV1Q4241456OiJ....."
+    "success": true,
+    "message": "Authentication successful",
+    "token": "eyJ0eXAiOiJKV1Q4241456OiJ.....",
+    "user_id": "56374189802409nfqhxaca"
 }
 ```
 
