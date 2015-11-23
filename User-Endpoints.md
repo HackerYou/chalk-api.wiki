@@ -39,10 +39,29 @@ All routes require you to be authorized. Make a `GET` request to `/v1/user/authe
 ###`/v1/user`
 <strong>POST</strong> _Create user_
 
-Query | Value | Description
------- | ---- | ------
-`email` : string | `example@example.com` | Email to send user invite to
+***Request***
 
+```
+{
+    email: 'test@test.com'
+}
+```
+
+Also supports a common separated list or emails
+
+```
+{
+    email: 'test@test.com,example@test.com,email@test.com`
+}
+```
+
+***Response***
+```
+{
+    message: 'success',
+    usersAdded: 3 
+}
+```
 ###`/v1/user`
 <strong>GET</strong> _Get all users_
 
