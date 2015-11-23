@@ -160,3 +160,18 @@ Params | Value | Description
 ```
 
 ***
+
+###`/v1/user/:id`
+<strong>DELETE</strong> _Delete user by id_
+
+Params | Value | Description
+------ | ---- | ------
+`id` : string | `564e3514d127f403a3d5bbca` | User id for user.
+
+***Response***
+
+```
+{ 
+    user: [] 
+}
+```
