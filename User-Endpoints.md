@@ -123,4 +123,40 @@ Params | Value | Description
 }
 ```
 
+***
 
+###`/v1/user/:id`
+<strong>PUT</strong> _Update user by id and return updated user_
+
+Params | Value | Description
+------ | ---- | ------
+`id` : string | `564e3514d127f403a3d5bbca` | User id for user.
+
+***Request***
+
+```
+{
+      "_id": "564e3514d127f403a3d5bbca",
+      "firstName" : "Shawn",
+      "lastName" : "Mendes"
+      "email": "example@hackeryou.com",
+      "created_at": 1447965972694,
+      "courses": [534144e113b56a5cc,535129c5e03a3872852]
+}
+```
+
+***Response***
+
+```
+{
+    "_id": "564e3514d127f403a3d5bbca",
+    "firstName" : "Shawn",
+    "lastName" : "Mendes"
+    "email": "example@hackeryou.com",
+    "created_at": 1447965972694,
+    "updated_at": 1457890802694,
+    "courses": [534144e113b56a5cc,535129c5e03a3872852]
+}
+```
+
+***
