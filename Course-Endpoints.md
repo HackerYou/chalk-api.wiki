@@ -8,6 +8,53 @@ Headers | Value | Description
 ------ | ---- | ------
 `x-access-token` : string | `token` | Token received from authentication.
 
+***Response***
+
+```
+{
+  "course": [
+    {
+      "_id": "564a44032e55ee5430afb11f",
+      "title": "Boot Camp",
+      "template": true,
+      "created_at": 1447707651903,
+      "updated_at": 1447862257479,
+      "lessons": [
+        "..."
+      ]
+    },
+    {
+      "_id": "564a448f2e55ee5430afb126",
+      "title": "Part Time HTML/CSS",
+      "template": true,
+      "created_at": 1447707791273,
+      "lessons": [
+          "..."
+       ]
+    },
+    {
+      "_id": "564a449a2e55ee5430afb12d",
+      "title": "Part Time Javascript",
+      "template": true,
+      "created_at": 1447707802957,
+      "lessons": [
+          "..."
+       ]
+    },
+    {
+      "_id": "564a44c22e55ee5430afb134",
+      "title": "Part Time Ruby on Rails",
+      "template": true,
+      "created_at": 1447707842957,
+      "lessons": [
+          "..."
+       ]
+    }
+  ]
+}
+```
+
+An array of less
 ###`/v1/course/template`
 <strong>POST</strong> _Create course template_
 
