@@ -1,3 +1,38 @@
+###`/v1/user/authenticate`
+<strong>GET</strong> _Authenticate user and return token_
+
+Query | Value | Description
+------ | ---- | ------
+`email` : string | `example@example.com` | Email you signed up with
+`password` : string | `password` | Password for your account.
+
+**Response**
+```
+//Success
+{
+  "success": true,
+  "message": "Authentication successful",
+  "token": "eyJ0eXAiOiJKV1Q4241456OiJ....."
+}
+```
+
+```
+//Failed - Incorrect password
+{
+  "success": false,
+  "message": "Authentication failed",
+  "token": ""
+}
+```
+
+```
+//Error
+{
+  "success": false,
+  "message": "User does not exist"
+}
+```
+
 ##Authentication
 All routes require you to be authorized. Make a `GET` request to `/v1/user/authenticate` to get your token. Ever authenticated route requires a `x-access-token` header with your token sent.
 
@@ -17,6 +52,4 @@ Query | Value | Description
 Params | Value | Description
 ------ | ---- | ------
 `id` : string | `35467c65fg87ds235464g87h6` | User id for user.
-
-
 
