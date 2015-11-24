@@ -142,7 +142,7 @@ Params | Value | Description
 ***
 
 ###`/v1/exercise/:exerciseId`
-<strong>DELETE</strong> _Update specific exercise_
+<strong>DELETE</strong> _Delete specific exercise_
 
 Headers | Value | Description
 ------ | ---- | ------
