@@ -192,7 +192,7 @@ Headers | Value | Description
 
 Params | Value | Description
 ------ | ---- | ------
-`id` : string | `565483d076099d4b1bf5163d` | Id from course.
+`id` : string | `5654888276099d4b1bf5163e` | Id from course.
 
 ***Response***
 ```
@@ -221,7 +221,7 @@ Headers | Value | Description
 
 Params | Value | Description
 ------ | ---- | ------
-`id` : string | `565483d076099d4b1bf5163d` | Id from course.
+`id` : string | `5654888276099d4b1bf5163e` | Id from course.
 
 ***Request***
 
@@ -251,14 +251,28 @@ Params | Value | Description
 	}
 }
 ```
+***
 
-
-###`/v1/course/:courseId`
+###`/v1/course/:id`
 <strong>DELETE</strong> _Delete specific course_
 
 Headers | Value | Description
 ------ | ---- | ------
 `x-access-token` : string | `token` | Token received from authentication.
+
+Params | Value | Description
+------ | ---- | ------
+`id` : string | `5654888276099d4b1bf5163e` | Id from course
+
+***Response***
+
+```
+{
+	course: []
+}
+```
+
+***
 
 ###`/v1/course/:courseId/lesson/:lessonId`
 <strong>PUT</strong> _Add lesson to course_
@@ -267,7 +281,26 @@ Headers | Value | Description
 ------ | ---- | ------
 `x-access-token` : string | `token` | Token received from authentication.
 
-DELETE `/v1/course/:courseId/lesson/:lessonId`
+***Reponse***
+
+```
+{
+  	"course": {
+		"_id": "5654888276099d4b1bf5163e",
+		"title": "A Updated course title",
+	    "template": false,
+	    "created_at": 1448379344940,
+	    "__v": 1,
+	    "updated_at": 1448381727355,
+	    "students": [],
+    	"lessons": [
+      		"565380b92185c27c0220a484"
+    	]
+	}
+}
+```
+
+***
 
 ###`/v1/course/:courseId/lesson/:lessonId`
 <strong>DELETE</strong> _Remove lesson from course_
@@ -275,3 +308,6 @@ DELETE `/v1/course/:courseId/lesson/:lessonId`
 Headers | Value | Description
 ------ | ---- | ------
 `x-access-token` : string | `token` | Token received from authentication.
+
+
+
