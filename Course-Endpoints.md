@@ -159,12 +159,10 @@ Headers | Value | Description
 ***Request***
 ```
 {
-	"course": {
-		"title": "A new course",
-		"template": false,
-		"created_at": 1448379344940,
-		"lessons": [...]
-	}
+	"title": "A new course",
+	"template": false,
+	"created_at": 1448379344940,
+	"lessons": [...]
 }
 ```
 
@@ -174,6 +172,7 @@ Headers | Value | Description
 	"course": {
 		"__v": 0,
 		"template": false,
+		"title": "A new course",
 		"created_at": 1448380546068,
 		"_id": "5654888276099d4b1bf5163e",
 		"students": [],
@@ -201,6 +200,7 @@ Params | Value | Description
 	"course": [
 		{
 			"_id": "5654888276099d4b1bf5163e",
+			"title": "A new course",
 			"template": false,
 			"created_at": 1448380546068,
 			"students": [],
@@ -212,12 +212,45 @@ Params | Value | Description
 
 ***
 
-###`/v1/course/:courseId`
+###`/v1/course/:id`
 <strong>PUT</strong> _Update specific course_
 
 Headers | Value | Description
 ------ | ---- | ------
 `x-access-token` : string | `token` | Token received from authentication.
+
+Params | Value | Description
+------ | ---- | ------
+`id` : string | `565483d076099d4b1bf5163d` | Id from course.
+
+***Request***
+
+```
+{
+	"_id": "5654888276099d4b1bf5163e",
+	"template": false,
+	"title": "A Updated course title",
+	"created_at": 1448380546068,
+	"students": [],
+	"lessons": []
+}
+```
+
+***Response***
+```
+{
+	"course": {
+		"_id": "5654888276099d4b1bf5163e",
+		"title": "A Updated course title",
+		"template": false,
+		"created_at": 1448380546068,
+		"__v": 0,
+		"updated_at": 1448381481864,
+		"students": [],
+		"lessons": []
+	}
+}
+```
 
 
 ###`/v1/course/:courseId`
