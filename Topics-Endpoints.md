@@ -42,6 +42,8 @@ Headers | Value | Description
 }
 ```
 
+***
+
 ###`/v1/topic`
 <strong>POST</strong> _Create topic_
 
@@ -49,26 +51,131 @@ Headers | Value | Description
 ------ | ---- | ------
 `x-access-token` : string | `token` | Token received from authentication.
 
+***Request***
+```
+{
+	"title" : "jQuery"
+}
+```
 
-###`/v1/topic/:topicId`
+***Response***
+```
+{
+	"topic": {
+		"__v": 0,
+		"title": "jQuery",
+		"created_at": 1448393146034,
+		"_id": "5654b9ba3cf39ed12dc04942",
+		"revisions": [],
+		"lessons": [],
+		"exercises": []
+	}
+}
+```
+
+***
+
+###`/v1/topic/:id`
 <strong>GET</strong> _Get specific topic_
 
 Headers | Value | Description
 ------ | ---- | ------
 `x-access-token` : string | `token` | Token received from authentication.
 
+Params | Value | Description
+------ | ---- | ------
+`id` : string | `token` | ID of topic.
 
-###`/v1/topic/:topicId`
+***Response***
+```
+{
+	"topic": {
+		"_id": "5654b9ba3cf39ed12dc04942",
+		"title": "jQuery",
+		"created_at": 1448393146034,
+		"revisions": [],
+		"lessons": [],
+		"exercises": []
+	}
+}
+```
+
+***
+
+###`/v1/topic/:id`
 <strong>PUT</strong> _Update specific topic_
 
 Headers | Value | Description
 ------ | ---- | ------
 `x-access-token` : string | `token` | Token received from authentication.
 
+Params | Value | Description
+------ | ---- | ------
+`id` : string | `token` | ID of topic.
 
-###`/v1/topic/:topicId`
+***Request***
+```
+}
+	"topic": {
+	    "_id": "5654b9ba3cf39ed12dc04942",
+	    "title": "jQuery",
+	    "created_at": 1448393146034,
+	    "__v": 0,
+	    "updated_at": 1448395427011,
+	    "description": "A look at the jQuery Javascript library",
+	    "body": "Lessons content goes here",
+	    "revisions": [],
+	    "lessons": [],
+	    "exercises": []
+  	}
+}
+```
+
+***Response***
+```
+}
+	"topic": {
+	    "_id": "5654b9ba3cf39ed12dc04942",
+	    "title": "jQuery",
+	    "created_at": 1448393146034,
+	    "__v": 0,
+	    "updated_at": 1448395427011,
+	    "description": "A look at the jQuery Javascript library",
+	    "body": "Lessons content goes here",
+	    "revisions": [
+	    	{
+		        "_id": "5654b9ba3cf39ed12dc04942",
+		        "title": "jQuery",
+		        "created_at": 1448393146034,
+		        "__v": 0,
+		        "updated_at": 1448395373197,
+		        "revisions": [],
+		        "lessons": [],
+		        "exercises": []
+			}
+	    ],
+	    "lessons": [],
+	    "exercises": []
+	}
+}
+```
+
+***
+
+###`/v1/topic/:id`
 <strong>DELETE</strong> _Delete specific topic_
 
 Headers | Value | Description
 ------ | ---- | ------
 `x-access-token` : string | `token` | Token received from authentication.
+
+Params | Value | Description
+------ | ---- | ------
+`id` : string | `token` | ID of topic.
+
+***Response***
+```
+{
+	"topic" : []
+}
+```
