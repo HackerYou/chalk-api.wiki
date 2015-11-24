@@ -54,7 +54,10 @@ Headers | Value | Description
 }
 ```
 
-An array of less
+An array of lessons is returned as well.
+
+***
+
 ###`/v1/course/template`
 <strong>POST</strong> _Create course template_
 
@@ -86,6 +89,8 @@ Headers | Value | Description
 }
 ```
 
+***
+
 ###`/v1/course/template/:id`
 <strong>GET</strong> _Get specific course template_
 
@@ -110,6 +115,8 @@ Params | Value | Description
 	}
 }
 ```
+
+***
 
 ###`/v1/course`
 <strong>GET</strong> _Return all courses_
@@ -140,6 +147,8 @@ Headers | Value | Description
 
 ```
 
+***
+
 ###`/v1/course`
 <strong>POST</strong> _Create course_
 
@@ -147,12 +156,61 @@ Headers | Value | Description
 ------ | ---- | ------
 `x-access-token` : string | `token` | Token received from authentication.
 
-###`/v1/course/:courseId`
+***Request***
+```
+{
+	"course": {
+		"title": "A new course",
+		"template": false,
+		"created_at": 1448379344940,
+		"lessons": [...]
+	}
+}
+```
+
+***Response***
+```
+{
+	"course": {
+		"__v": 0,
+		"template": false,
+		"created_at": 1448380546068,
+		"_id": "5654888276099d4b1bf5163e",
+		"students": [],
+		"lessons": []
+	}
+}
+```
+
+***
+
+###`/v1/course/:id`
 <strong>GET</strong> _Get specific course_
 
 Headers | Value | Description
 ------ | ---- | ------
 `x-access-token` : string | `token` | Token received from authentication.
+
+Params | Value | Description
+------ | ---- | ------
+`id` : string | `565483d076099d4b1bf5163d` | Id from course.
+
+***Response***
+```
+{
+	"course": [
+		{
+			"_id": "5654888276099d4b1bf5163e",
+			"template": false,
+			"created_at": 1448380546068,
+			"students": [],
+			"lessons": []
+		}
+	]
+}
+```
+
+***
 
 ###`/v1/course/:courseId`
 <strong>PUT</strong> _Update specific course_
