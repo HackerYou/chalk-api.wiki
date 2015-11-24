@@ -62,12 +62,54 @@ Headers | Value | Description
 ------ | ---- | ------
 `x-access-token` : string | `token` | Token received from authentication.
 
-###`/v1/course/template/:templateId`
+***Request***
+
+```
+{
+    "title": "New Template"
+}
+```
+
+***Response***
+
+```
+{
+	"course": {
+	    "__v": 0,
+	    "title": "A new template",
+	    "template": true,
+	    "created_at": 1448379344940,
+	    "_id": "565483d076099d4b1bf5163d",
+	    "students": [],
+	    "lessons": []
+	}
+}
+```
+
+###`/v1/course/template/:id`
 <strong>GET</strong> _Get specific course template_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
 
 Params | Value | Description
 ------ | ---- | ------
-`token` : string | `token` | Token received from authentication.
+`id` : string | `565483d076099d4b1bf5163d` | Id from template.
+
+
+***Response***
+
+```
+{
+	"course": {
+		"title": "A new template",
+		"template": true,
+		"created_at": 1448379344940,
+		"lessons": [...]
+	}
+}
+```
 
 ###`/v1/course`
 <strong>GET</strong> _Return all courses_
@@ -75,6 +117,28 @@ Params | Value | Description
 Headers | Value | Description
 ------ | ---- | ------
 `x-access-token` : string | `token` | Token received from authentication.
+
+
+***Response***
+
+```
+{
+    "course": [
+    	{
+			"_id": "5653952433140c7c02dda721",
+			"updated_at": 1448318244730,
+			"title": "Summer 2015 Bootcamp",
+			"template": false,
+			"created_at": 1448318244701,
+			"term": "Summer 2015",
+			"description": "Test description",
+			"students": [...],
+			"lessons": [...]
+    	}
+    ]
+}
+
+```
 
 ###`/v1/course`
 <strong>POST</strong> _Create course_
