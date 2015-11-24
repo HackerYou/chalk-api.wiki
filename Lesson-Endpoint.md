@@ -4,55 +4,166 @@ All routes require you to be authorized. Make a `GET` request to `/v1/user/authe
 ###`/v1/lesson`
 <strong>GET</strong> _Return all lessons_
 
-Params | Value | Description
+Headers | Value | Description
 ------ | ---- | ------
-`token` : string | `token` | Token received from authentication.
+`x-access-token` : string | `token` | Token received from authentication.
 
+***Response***
+
+```
+{
+  	"lesson": [
+	    {
+	      "_id": "565380b92185c27c0220a484",
+	      "title": "Intro to HTML",
+	      "created_at": 1448313017809,
+	      "revisions": [...],
+	      "topics": [...]
+	    },
+	    {
+	      "_id": "56538143c5c8307c02de3024",
+	      "title": "Semantic Elements",
+	      "created_at": 1448313155528,
+	      "revisions": [...],
+	      "topics": [...]
+	    },
+	    {
+	      "_id": "5653817bec65cc7c028075ba",
+	      "title": "CSS Selectors",
+	      "created_at": 1448313211109,
+	      "revisions": [...],
+	      "topics": [...]
+	    }
+   	]
+}
+```
+
+***
 
 ###`/v1/lesson`
-<strong>GET</strong> Create lesson_
+<strong>POST</strong> _Create lesson_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
+***Request***
+```
+{
+	title: "New lesson"
+}
+```
+
+***Response***
+```
+{
+	"lesson": {
+		"__v": 0,
+		"title": "New lesson",
+		"created_at": 1448384326699,
+		"_id": "5654974676099d4b1bf51641",
+		"revisions": [],
+		"topics": []
+	}
+}
+```
+
+***
+ 
+###`/v1/lesson/:id`
+<strong>GET</strong> _Return specific lesson
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
 
 Params | Value | Description
 ------ | ---- | ------
-`token` : string | `token` | Token received from authentication.
+`id` : string | `5654974676099d4b1bf51641` | ID from lesson.
 
+***Response***
 
-###`/v1/lesson/:lessonId`
-<strong>GET</strong> _Return specific course_
+```
+{
+	"lesson": {
+		"_id": "5654974676099d4b1bf51641",
+		"title": "New lesson",
+		"created_at": 1448384326699,
+		"revisions": [],
+		"topics": []
+	}
+}
+```
 
-Params | Value | Description
------- | ---- | ------
-`token` : string | `token` | Token received from authentication.
+***
 
-
-
-###`/v1/lesson/:lessonId`
+###`/v1/lesson/:id`
 <strong>PUT</strong> _Update specific course_
 
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
 Params | Value | Description
 ------ | ---- | ------
-`token` : string | `token` | Token received from authentication.
+`id` : string | `5654974676099d4b1bf51641` | ID from lesson.
+
+***Request***
+
+```
+{
+	"_id": "5654974676099d4b1bf51641",
+	"title": "Updated lesson title",
+	"created_at": 1448384326699,
+	"revisions": [],
+	"topics": []
+}
+```
+
+***Response***
+```
+{
+  "lesson": {
+    "_id": "5654974676099d4b1bf51641",
+    "title": "Updated lesson title",
+    "created_at": 1448384326699,
+    "__v": 0,
+    "updated_at": 1448384581321,
+    "revisions": [
+      {
+        "_id": "5654974676099d4b1bf51641",
+        "title": "New lesson",
+        "created_at": 1448384326699,
+        "__v": 0,
+        "revisions": [],
+        "topics": []
+      }
+    ],
+    "topics": []
+  }
+}
+```
 
 
 ###`/v1/lesson/:lessonId`
 <strong>DELETE</strong> _Delete specific course_
 
-Params | Value | Description
+Headers | Value | Description
 ------ | ---- | ------
-`token` : string | `token` | Token received from authentication.
+`x-access-token` : string | `token` | Token received from authentication.
 
 
 ###`/v1/lesson/:lessonId/topic/:topicId`
 <strong>PUT</strong> _Add topic to lesson_
 
-Params | Value | Description
+Headers | Value | Description
 ------ | ---- | ------
-`token` : string | `token` | Token received from authentication.
+`x-access-token` : string | `token` | Token received from authentication.
 
 ###`/v1/lesson/:lessonId/topic/:topicId`
 <strong>DELETE</strong> _Remove topic to lesson_
 
-Params | Value | Description
+Headers | Value | Description
 ------ | ---- | ------
-`token` : string | `token` | Token received from authentication.
+`x-access-token` : string | `token` | Token received from authentication.
 
