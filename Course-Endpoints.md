@@ -100,7 +100,7 @@ Headers | Value | Description
 
 Params | Value | Description
 ------ | ---- | ------
-`id` : string | `565483d076099d4b1bf5163d` | Id from template.
+`id` : string | `565483d076099d4b1bf5163d` | ID from template.
 
 
 ***Response***
@@ -192,7 +192,7 @@ Headers | Value | Description
 
 Params | Value | Description
 ------ | ---- | ------
-`id` : string | `5654888276099d4b1bf5163e` | Id from course.
+`id` : string | `5654888276099d4b1bf5163e` | ID from course.
 
 ***Response***
 ```
@@ -221,7 +221,7 @@ Headers | Value | Description
 
 Params | Value | Description
 ------ | ---- | ------
-`id` : string | `5654888276099d4b1bf5163e` | Id from course.
+`id` : string | `5654888276099d4b1bf5163e` | ID from course.
 
 ***Request***
 
@@ -262,7 +262,7 @@ Headers | Value | Description
 
 Params | Value | Description
 ------ | ---- | ------
-`id` : string | `5654888276099d4b1bf5163e` | Id from course
+`id` : string | `5654888276099d4b1bf5163e` | ID from course
 
 ***Response***
 
@@ -280,6 +280,12 @@ Params | Value | Description
 Headers | Value | Description
 ------ | ---- | ------
 `x-access-token` : string | `token` | Token received from authentication.
+
+Params | Value | Description
+------ | ---- | ------
+`courseId` : string | `5654888276099d4b1bf5163e` | ID from course
+`lessonId` : string | `565380b92185c27c0220a484` | ID from lesson
+
 
 ***Reponse***
 
@@ -309,5 +315,25 @@ Headers | Value | Description
 ------ | ---- | ------
 `x-access-token` : string | `token` | Token received from authentication.
 
+Params | Value | Description
+------ | ---- | ------
+`courseId` : string | `5654888276099d4b1bf5163e` | ID from course
+`lessonId` : string | `565380b92185c27c0220a484` | ID from lesson
 
+***Response***
+
+```
+{
+	"course": {
+	    "_id": "5654888276099d4b1bf5163e",
+	    "title": "A Updated course title",
+	    "template": false,
+	    "created_at": 1448379344940,
+	    "__v": 2,
+	    "updated_at": 1448382432185,
+	    "students": [],
+	    "lessons": []
+	}
+}
+```
 
