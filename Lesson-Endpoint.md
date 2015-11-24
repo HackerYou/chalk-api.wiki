@@ -144,13 +144,25 @@ Params | Value | Description
 }
 ```
 
+****
 
-###`/v1/lesson/:lessonId`
+###`/v1/lesson/:id`
 <strong>DELETE</strong> _Delete specific course_
 
 Headers | Value | Description
 ------ | ---- | ------
 `x-access-token` : string | `token` | Token received from authentication.
+
+Params | Value | Description
+------ | ---- | ------
+`id` : string | `5654974676099d4b1bf51641` | ID from lesson.
+
+***Response***
+```
+{
+	"lessons": []
+}
+```
 
 
 ###`/v1/lesson/:lessonId/topic/:topicId`
@@ -160,10 +172,72 @@ Headers | Value | Description
 ------ | ---- | ------
 `x-access-token` : string | `token` | Token received from authentication.
 
+Params | Value | Description
+------ | ---- | ------
+`lessonId` : string | `5654974676099d4b1bf51641` | ID from lesson.
+`topicId` : string | `565380b92185c27c0220a488` | ID from topic
+
+***Response***
+```
+{
+	"lesson": {
+		"_id": "5654974676099d4b1bf51641",
+		"title": "Updated lesson title",
+		"created_at": 1448384326699,
+		"__v": 1,
+		"updated_at": 1448384987246,
+		"revisions": [
+			{
+				"_id": "5654974676099d4b1bf51641",
+				"title": "New lesson",
+				"created_at": 1448384326699,
+				"__v": 0,
+				"revisions": [],
+				"topics": []
+			}
+		],
+		"topics": [
+			"565380b92185c27c0220a488"
+		]
+	}
+}
+```
+
+
 ###`/v1/lesson/:lessonId/topic/:topicId`
 <strong>DELETE</strong> _Remove topic to lesson_
 
 Headers | Value | Description
 ------ | ---- | ------
 `x-access-token` : string | `token` | Token received from authentication.
+
+Params | Value | Description
+------ | ---- | ------
+`lessonId` : string | `5654974676099d4b1bf51641` | ID from lesson.
+`topicId` : string | `565380b92185c27c0220a488` | ID from topic
+
+
+***Response***
+```
+{
+	"lesson": {
+		"_id": "5654974676099d4b1bf51641",
+		"title": "Updated lesson title",
+		"created_at": 1448384326699,
+		"__v": 1,
+		"updated_at": 1448384987246,
+		"revisions": [
+			{
+				"_id": "5654974676099d4b1bf51641",
+				"title": "New lesson",
+				"created_at": 1448384326699,
+				"__v": 0,
+				"revisions": [],
+				"topics": []
+			}
+		],
+		"topics": []
+	}
+}
+```
 
