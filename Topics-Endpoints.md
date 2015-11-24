@@ -111,7 +111,7 @@ Headers | Value | Description
 
 Params | Value | Description
 ------ | ---- | ------
-`id` : string | `token` | ID of topic.
+`id` : string | `5654b9ba3cf39ed12dc04942` | ID of topic.
 
 ***Request***
 ```
@@ -171,7 +171,7 @@ Headers | Value | Description
 
 Params | Value | Description
 ------ | ---- | ------
-`id` : string | `token` | ID of topic.
+`id` : string | `5654b9ba3cf39ed12dc04942` | ID of topic.
 
 ***Response***
 ```
@@ -179,3 +179,91 @@ Params | Value | Description
 	"topic" : []
 }
 ```
+
+***
+
+###`/v1/topic/:topicId/exercise/:exerciseId`
+<strong>PUT</strong> _Add an exercise to a topic_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
+Params | Value | Description
+------ | ---- | ------
+`topicId` : string | `5654b9ba3cf39ed12dc04942` | ID of topic.
+`exerciseId` : string | `5653873d33140c7c02dda5a1` | ID of exercise.
+
+***Response***
+```
+{
+	"topic": {
+	    "_id": "5654b9ba3cf39ed12dc04942",
+	    "title": "jQuery",
+	    "created_at": 1448393146034,
+	    "__v": 1,
+	    "updated_at": 1448403525689,
+	    "description": "A look at the jQuery Javascript library",
+	    "body": "Lessons content goes here",
+	    "revisions": [
+			{
+	        	"_id": "5654b9ba3cf39ed12dc04942",
+		        "title": "jQuery",
+		        "created_at": 1448393146034,
+		        "__v": 0,
+		        "updated_at": 1448395373197,
+		        "revisions": [],
+		        "lessons": [],
+		        "exercises": []
+		     }
+	    ],
+	    "lessons": [],
+	    "exercises": [
+	      "5653873d33140c7c02dda5a1"
+	    ]
+	}
+}
+```
+
+###`/v1/topic/:topicId/exercise/:exerciseId`
+<strong>Delete</strong> _Remove an exercise to a topic_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
+Params | Value | Description
+------ | ---- | ------
+`topicId` : string | `5654b9ba3cf39ed12dc04942` | ID of topic.
+`exerciseId` : string | `5653873d33140c7c02dda5a1` | ID of exercise.
+
+***Response***
+```
+{
+	"topic": {
+	    "_id": "5654b9ba3cf39ed12dc04942",
+	    "title": "jQuery",
+	    "created_at": 1448393146034,
+	    "__v": 1,
+	    "updated_at": 1448403525689,
+	    "description": "A look at the jQuery Javascript library",
+	    "body": "Lessons content goes here",
+	    "revisions": [
+			{
+	        	"_id": "5654b9ba3cf39ed12dc04942",
+		        "title": "jQuery",
+		        "created_at": 1448393146034,
+		        "__v": 0,
+		        "updated_at": 1448395373197,
+		        "revisions": [],
+		        "lessons": [],
+		        "exercises": []
+		     }
+	    ],
+	    "lessons": [],
+	    "exercises": []
+	}
+}
+```
+
+
