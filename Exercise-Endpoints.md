@@ -147,3 +147,14 @@ Params | Value | Description
 Headers | Value | Description
 ------ | ---- | ------
 `token` : string | `token` | Token received from authentication.
+
+Params | Value | Description
+------ | ---- | ------
+`id` : string | `token` | ID from exercise.
+
+***Response***
+```
+{
+	"exercise": []
+}
+```
