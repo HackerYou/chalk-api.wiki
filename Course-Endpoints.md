@@ -1,5 +1,5 @@
 ##Authentication
-All routes require you to be authorized. Make a `GET` request to `/v1/user/authenticate` to get your token. Ever authenticated route requires a `x-access-token` header with your token sent.
+All routes require you to be authorized. Make a `GET` request to `/v1/user/authenticate` to get your token. Every authenticated route requires a `x-access-token` header with your token sent.
 
 ###`/v1/course/template`
 <strong>GET</strong> _Return all course templates_
