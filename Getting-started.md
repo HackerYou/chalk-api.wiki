@@ -1,5 +1,5 @@
 ##Authentication
-All routes (except `/v1/user/authenticate`) require you to be authorized. Make a `GET` request to `/v1/user/authenticate` to get your token. Ever authenticated route requires a `x-access-token` header with your token sent.
+All routes (except `/v1/user/authenticate`) require you to be authorized. Make a `GET` request to `/v1/user/authenticate` to get your token. Every authenticated route requires a `x-access-token` header with your token sent.
 
 There are three levels of users. 
 
