@@ -38,7 +38,8 @@ Headers | Value | Description
 			"lessons": [
 				"5654974676099d4b1bf51641"
 			],
-			"exercises": []
+			"exercises": [],
+			"time": 30
 		},
 		{
 			"_id": "56538143c5c8307c02de3028",
@@ -46,7 +47,8 @@ Headers | Value | Description
 			"created_at": 1448313155600,
 			"revisions": [],
 			"lessons": [],
-			"exercises": []
+			"exercises": [],
+			"time": 10
 		},
 		{
 			"_id": "5653817dec65cc7c028075be",
@@ -54,7 +56,8 @@ Headers | Value | Description
 			"created_at": 1448313213192,
 			"revisions": [],
 			"lessons": [],
-			"exercises": []
+			"exercises": [],
+			"time": 4
 		}
 	]
 }
@@ -86,7 +89,8 @@ Headers | Value | Description
 		"_id": "5654b9ba3cf39ed12dc04942",
 		"revisions": [],
 		"lessons": [],
-		"exercises": []
+		"exercises": [],
+		"time": 14
 	}
 }
 ```
@@ -113,7 +117,8 @@ Params | Value | Description
 		"created_at": 1448393146034,
 		"revisions": [],
 		"lessons": [],
-		"exercises": []
+		"exercises": [],
+		"time": 45
 	}
 }
 ```
@@ -144,7 +149,8 @@ Params | Value | Description
 	    "body": "Lessons content goes here",
 	    "revisions": [],
 	    "lessons": [],
-	    "exercises": []
+	    "exercises": [],
+	    "time": 25
   	}
 }
 ```
@@ -173,7 +179,8 @@ Params | Value | Description
 			}
 	    ],
 	    "lessons": [],
-	    "exercises": []
+	    "exercises": [],
+	    "time": 25
 	}
 }
 ```
@@ -236,6 +243,7 @@ Params | Value | Description
 		     }
 	    ],
 	    "lessons": [],
+	    "time": 25,
 	    "exercises": [
 	      "5653873d33140c7c02dda5a1"
 	    ]
@@ -279,6 +287,7 @@ Params | Value | Description
 		     }
 	    ],
 	    "lessons": [],
+	    "time": 25,
 	    "exercises": []
 	}
 }
