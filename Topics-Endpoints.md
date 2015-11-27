@@ -1,6 +1,24 @@
 ##Authentication
 All routes require you to be authorized. Make a `GET` request to `/v1/user/authenticate` to get your token. Every authenticated route requires a `x-access-token` header with your token sent.
 
+Available fields:
+
+```
+{
+    title: String,
+    exercises: [/* exercise objects */],
+    lessons: [/* lesson objects */],
+    revisions: [/* array of previous revisions */],
+    body: String,
+    description: String,
+    category: String,
+    time: Number,
+    created_at: Number,
+    created_by: String,
+    updated_at: Number,
+    updated_by: String
+}
+```
 ###`/v1/topic`
 <strong>GET</strong> _Get all topics_
 
