@@ -1,7 +1,7 @@
 ##Authentication
 All routes require you to be authorized. Make a `GET` request to `/v1/user/authenticate` to get your token. Every authenticated route requires a `x-access-token` header with your token sent.
 
-####Available fields:
+####Available fields
 
 ```
 {
