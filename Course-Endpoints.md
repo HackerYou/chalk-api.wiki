@@ -39,7 +39,7 @@ Headers | Value | Description
       "template": true,
       "created_at": 1447707651903,
       "updated_at": 1447862257479,
-      "lessons": [
+      "sections": [
         "..."
       ]
     },
@@ -48,7 +48,7 @@ Headers | Value | Description
       "title": "Part Time HTML/CSS",
       "template": true,
       "created_at": 1447707791273,
-      "lessons": [
+      "sections": [
           "..."
        ]
     },
@@ -57,7 +57,7 @@ Headers | Value | Description
       "title": "Part Time Javascript",
       "template": true,
       "created_at": 1447707802957,
-      "lessons": [
+      "sections": [
           "..."
        ]
     },
@@ -66,7 +66,7 @@ Headers | Value | Description
       "title": "Part Time Ruby on Rails",
       "template": true,
       "created_at": 1447707842957,
-      "lessons": [
+      "sections": [
           "..."
        ]
     }
@@ -104,7 +104,7 @@ Headers | Value | Description
 	    "created_at": 1448379344940,
 	    "_id": "565483d076099d4b1bf5163d",
 	    "students": [],
-	    "lessons": []
+	    "sections": []
 	}
 }
 ```
@@ -131,7 +131,7 @@ Params | Value | Description
 		"title": "A new template",
 		"template": true,
 		"created_at": 1448379344940,
-		"lessons": [...]
+		"sections": [...]
 	}
 }
 ```
@@ -160,7 +160,7 @@ Headers | Value | Description
 			"term": "Summer 2015",
 			"description": "Test description",
 			"students": [...],
-			"lessons": [...]
+			"sections": [...]
     	}
     ]
 }
@@ -182,7 +182,7 @@ Headers | Value | Description
 	"title": "A new course",
 	"template": false,
 	"created_at": 1448379344940,
-	"lessons": [...]
+	"sections": [...]
 }
 ```
 
@@ -196,7 +196,7 @@ Headers | Value | Description
 		"created_at": 1448380546068,
 		"_id": "5654888276099d4b1bf5163e",
 		"students": [],
-		"lessons": []
+		"sections": []
 	}
 }
 ```
@@ -224,7 +224,7 @@ Params | Value | Description
 			"template": false,
 			"created_at": 1448380546068,
 			"students": [],
-			"lessons": []
+			"sections": []
 		}
 	]
 }
@@ -252,7 +252,7 @@ Params | Value | Description
 	"title": "A Updated course title",
 	"created_at": 1448380546068,
 	"students": [],
-	"lessons": []
+	"sections": []
 }
 ```
 
@@ -267,7 +267,7 @@ Params | Value | Description
 		"__v": 0,
 		"updated_at": 1448381481864,
 		"students": [],
-		"lessons": []
+		"sections": []
 	}
 }
 ```
@@ -294,8 +294,8 @@ Params | Value | Description
 
 ***
 
-###`/v1/course/:courseId/lesson/:lessonId`
-<strong>PUT</strong> _Add lesson to course_
+###`/v1/course/section/:sectionId/lesson/:lessonId`
+<strong>PUT</strong> _Add lesson to section in a course_
 
 Headers | Value | Description
 ------ | ---- | ------
@@ -303,7 +303,7 @@ Headers | Value | Description
 
 Params | Value | Description
 ------ | ---- | ------
-`courseId` : string | `5654888276099d4b1bf5163e` | ID from course
+`sectionId` : string | `5654888276099d4b1bf5163e` | ID from section
 `lessonId` : string | `565380b92185c27c0220a484` | ID from lesson
 
 
@@ -312,24 +312,24 @@ Params | Value | Description
 ```
 {
   	"course": {
-		"_id": "5654888276099d4b1bf5163e",
-		"title": "A Updated course title",
+	    "_id": "5654888276099d4b1bf5163e",
+	    "title": "A Updated course title",
 	    "template": false,
 	    "created_at": 1448379344940,
 	    "__v": 1,
 	    "updated_at": 1448381727355,
 	    "students": [],
-    	"lessons": [
+    	    "sections": [
       		"565380b92185c27c0220a484"
-    	]
+    	    ]
 	}
 }
 ```
 
 ***
 
-###`/v1/course/:courseId/lesson/:lessonId`
-<strong>DELETE</strong> _Remove lesson from course_
+###`/v1/course/section/:sectionId/lesson/:lessonId`
+<strong>DELETE</strong> _Remove lesson from a section of a course_
 
 Headers | Value | Description
 ------ | ---- | ------
@@ -337,7 +337,7 @@ Headers | Value | Description
 
 Params | Value | Description
 ------ | ---- | ------
-`courseId` : string | `5654888276099d4b1bf5163e` | ID from course
+`sectionId` : string | `5654888276099d4b1bf5163e` | ID from section
 `lessonId` : string | `565380b92185c27c0220a484` | ID from lesson
 
 ***Response***
@@ -352,7 +352,7 @@ Params | Value | Description
 	    "__v": 2,
 	    "updated_at": 1448382432185,
 	    "students": [],
-	    "lessons": []
+	    "sections": []
 	}
 }
 ```
