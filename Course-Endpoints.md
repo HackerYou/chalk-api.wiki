@@ -1,6 +1,26 @@
 ##Authentication
 All routes require you to be authorized. Make a `GET` request to `/v1/user/authenticate` to get your token. Every authenticated route requires a `x-access-token` header with your token sent.
 
+####Available Fields
+```
+{
+    sections: [{ 
+        title: String, 
+        lessons: [/* lesson objects */] 
+    }],
+    template: Boolean,
+    term: String,
+    instructor: String,
+    description: String,
+    students: [/* user objects */],
+    title: String,
+    created_at: Number,
+    created_by: String,
+    updated_at: Number,
+    updated_by: String
+}
+```
+
 ###`/v1/course/template`
 <strong>GET</strong> _Return all course templates_
 
