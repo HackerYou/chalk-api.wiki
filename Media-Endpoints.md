@@ -49,7 +49,17 @@ Headers | Value | Description
 `x-access-token` : string | `token` | Token received from authentication.
 
 ***Request***
+AJAX example.
 ```
+let data = new FormData();
+data.append( 'file', file[0] );
+$.ajax({
+	url: `api-url/v1/media`,
+	method: 'POST',
+	data: data,
+	processData: false,
+	contentType: false
+});
 ```
 
 ***Response***
@@ -66,5 +76,24 @@ Headers | Value | Description
 ```
 
 ***
+
+###`/v1/media/:name`
+<strong>DELETE</strong> _Delete media_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
+Params | Value | Description
+------ | ---- | ------
+`name` : string | `image.jpg` | Name of file from media object
+
+***Response***
+```
+{
+    media: []
+}
+```
+
 
 
