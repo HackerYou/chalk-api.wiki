@@ -41,4 +41,30 @@ Headers | Value | Description
 
 ***
 
+###`/v1/media`
+<strong>POST</strong> _Upload media_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
+***Request***
+```
+```
+
+***Response***
+```
+{
+	media:  { 
+		    _id: '565918952bd03ab319518ce5',
+		    path: 'https://hychalknotes.s3.amazonaws.com/nodeschool.jpg',
+		    name: 'nodeschool.jpg',
+		    created_at: 1448679573552 
+		}
+	]
+}
+```
+
+***
+
 
