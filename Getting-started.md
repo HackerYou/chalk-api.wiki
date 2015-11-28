@@ -18,13 +18,13 @@ module.exports = {
 };
 ```
 
-`secret`: Used for authentication.
-`aws_bucket`: Name of your AWS S3 bucket.
-`aws_access_key_id`: AWS access key.
-`aws_secret_access_key`: AWS secret key.
-`mandrill_key`: Mandrill API Key.
-`mandrill_template.sign_up`: Template name for your signup email.
-`mandrill_template.forgot_password`: Template name for forgot password email.
+* `secret`: Used for authentication.
+* `aws_bucket`: Name of your AWS S3 bucket.
+* `aws_access_key_id`: AWS access key.
+* `aws_secret_access_key`: AWS secret key.
+* `mandrill_key`: Mandrill API Key.
+* `mandrill_template.sign_up`: Template name for your signup email.
+* `mandrill_template.forgot_password`: Template name for forgot password email.
 
 AWS is used to upload exercise files and images, these can later be managed from the media endpoints.
 
