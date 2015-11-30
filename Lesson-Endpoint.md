@@ -180,6 +180,7 @@ Params | Value | Description
 }
 ```
 
+***
 
 ###`/v1/lesson/:lessonId/topic/:topicId`
 <strong>PUT</strong> _Add topic to lesson_
@@ -219,6 +220,7 @@ Params | Value | Description
 }
 ```
 
+***
 
 ###`/v1/lesson/:lessonId/topic/:topicId`
 <strong>DELETE</strong> _Remove topic to lesson_
