@@ -294,7 +294,7 @@ Params | Value | Description
 
 ***
 
-###`/v1/course/:courseId/section/:sectionId`
+###`/v1/course/:courseId/section`
 <strong>POST</strong> _Add a section to a course_
 
 Headers | Value | Description
