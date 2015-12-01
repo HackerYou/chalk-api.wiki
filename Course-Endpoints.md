@@ -294,6 +294,37 @@ Params | Value | Description
 
 ***
 
+###`/v1/course/:courseId/section`
+<strong>POST</strong> _Add a section to a course_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
+Params | Value | Description
+------ | ---- | ------
+`courseId` : string | `5654888276099d4b1bf5163e` | ID from course
+
+***Response***
+
+```
+{
+    course: { 
+        sections: [ '565dcb8bee51bf925b6d6d5f' ],
+        students: [],
+        description: 'Test description',
+        term: 'Summer 2015',
+        created_at: 1448987531620,
+        template: false,
+        title: 'updated',
+        updated_at: 1448987531635,
+        _id: 565dcb8bee51bf925b6d6d5e,
+        __v: 1
+    } 
+}
+```
+
+***
 ###`/v1/course/section/:sectionId/lesson/:lessonId`
 <strong>PUT</strong> _Add lesson to section in a course_
 
