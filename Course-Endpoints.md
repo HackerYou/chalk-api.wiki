@@ -310,7 +310,7 @@ Params | Value | Description
 ```
 {
     course: { 
-        sections: [ '565dcb8bee51bf925b6d6d5f' ],
+        sections: [ /* section objects */],
         students: [],
         description: 'Test description',
         term: 'Summer 2015',
