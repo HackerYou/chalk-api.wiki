@@ -294,7 +294,7 @@ Params | Value | Description
 
 ***
 
-###`/v1/course/:courseId/section`
+###`/v1/course/:courseId/section/:sectionId`
 <strong>POST</strong> _Add a section to a course_
 
 Headers | Value | Description
@@ -320,6 +320,40 @@ Params | Value | Description
         updated_at: 1448987531635,
         _id: 565dcb8bee51bf925b6d6d5e,
         __v: 1
+    } 
+}
+```
+
+***
+
+###`/v1/course/:courseId/section/:sectionId`
+<strong>DELETE</strong> _Remove a section to a course_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
+Params | Value | Description
+------ | ---- | ------
+`courseId` : string | `5654888276099d4b1bf5163e` | ID from course
+`sectionId` : string | `565dcb8bee51bf925b6d6d5f` | ID from section
+
+
+***Response***
+
+```
+{ 
+    course: { 
+        sections: [],
+        students: [],
+        __v: 1,
+        description: 'Test description',
+        term: 'Summer 2015',
+        created_at: 1448988051409,
+        template: false,
+        title: 'updated',
+        updated_at: 1448988051419,
+        _id: 565dcd933c8c90925b80f756 
     } 
 }
 ```
