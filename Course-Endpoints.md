@@ -375,19 +375,12 @@ Params | Value | Description
 ***Reponse***
 
 ```
-{
-  	"course": {
-	    "_id": "5654888276099d4b1bf5163e",
-	    "title": "A Updated course title",
-	    "template": false,
-	    "created_at": 1448379344940,
-	    "__v": 1,
-	    "updated_at": 1448381727355,
-	    "students": [],
-    	    "sections": [
-      		"565380b92185c27c0220a484"
-    	    ]
-	}
+{ 
+  lessons: [ /* Lesson Objects */ ],
+  __v: 1,
+  title: 'New section',
+  _id: 565e211198ff05e1617e80fb,
+  updated_at: 1449009425571 
 }
 ```
 
