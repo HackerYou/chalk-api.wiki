@@ -305,6 +305,13 @@ Params | Value | Description
 ------ | ---- | ------
 `courseId` : string | `5654888276099d4b1bf5163e` | ID from course
 
+***Request***
+```
+{
+    title: 'section title'
+}
+```
+
 ***Response***
 
 ```
