@@ -7,7 +7,7 @@
     lastName: String,
     email: String,
     password: String,
-    courses: [/* course object */],
+    courses: [/* Course Object */],
     updated_at: Number,
     created_at: Number,
     first_sign_up: Boolean
