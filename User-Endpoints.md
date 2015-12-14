@@ -1,3 +1,19 @@
+####Available Fields
+```
+{	
+    admin: Boolean,
+    instructor: Boolean,
+    firstName: String,
+    lastName: String,
+    email: String,
+    password: String,
+    courses: [/* course object */],
+    updated_at: Number,
+    created_at: Number,
+    first_sign_up: Boolean
+}
+```
+
 ###`/v1/user/authenticate`
 <strong>GET</strong> _Authenticate user id and return token_
 
