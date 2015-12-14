@@ -19,7 +19,7 @@
 
 Query | Value | Description
 ------ | ---- | ------
-`email` : string | `example@example.com` | Email you signed up with
+`emails` : string | `example@example.com` | Email you signed up with
 `password` : string | `password` | Password for your account.
 
 **Response**
