@@ -457,3 +457,35 @@ Query | Value | Description
 	}
 }
 ```
+
+***
+
+###`/v1/course/:courseId/user/:userId`
+<strong>DETELE</strong> _Remove users to course_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
+Params | Value | Description
+------ | ---- | ------
+`courseId` : string | `5654888276099d4b1bf5163e` | ID from course
+`userId` : string | `5654888276099d4b151ea163e` | ID from user
+
+
+***Response***
+
+```
+{
+	"course": {
+	    "_id": "5654888276099d4b1bf5163e",
+	    "title": "A Updated course title",
+	    "template": false,
+	    "created_at": 1448379344940,
+	    "__v": 2,
+	    "updated_at": 1448382432185,
+	    "students": [],
+	    "sections": []
+	}
+}
+```
