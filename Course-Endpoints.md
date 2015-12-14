@@ -424,7 +424,7 @@ Params | Value | Description
 
 ***
 
-###`/v1/course/:courseId/user
+###`/v1/course/:courseId/user`
 <strong>POST</strong> _Add users to course_
 
 Headers | Value | Description
@@ -439,6 +439,7 @@ Query | Value | Description
 ------ | ---- | ------
 `emails` : string | `ryan@hackeryou,kristen@hackeryou.com` | Comma separated list of emails
 
+*If user already exists it will just add the course, otherwise it will create a new user and send them an email!*
 
 ***Response***
 
