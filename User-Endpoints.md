@@ -93,6 +93,10 @@ Headers | Value | Description
 ------ | ---- | ------
 `x-access-token` : string | `token` | Token received from authentication.
 
+Query | Value | Description
+------ | ---- | ------
+`instructor` : boolean | `true` | Token received from authentication.
+
 ***Response***
 ```
 {
