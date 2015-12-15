@@ -130,32 +130,6 @@ Query | Value | Description
 
 ***
 
-###`/v1/user/instructor`
-<strong>GET</strong> _Get all instructor_
-
-Headers | Value | Description
------- | ---- | ------
-`x-access-token` : string | `token` | Token received from authentication.
-
-***Response***
-```
-{
-  "user": [
-    {
-      "_id": "565353d6787671a7d2175120",
-      "email": "instructor@test.com",
-      "firstName": "Instructor",
-      "lastName": "User",
-      "admin": false,
-      "instructor": true,
-      "courses": []
-    }
-  ]
-}
-```
-
-***
-
 ###`/v1/user/:id`
 <strong>GET</strong> _Get user by id_
 
