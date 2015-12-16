@@ -216,3 +216,79 @@ Params | Value | Description
     user: [] 
 }
 ```
+
+***
+
+###`/v1/user/course/:courseId/lesson/:lessonId/favorite`
+<strong>POST</strong> _Add favourite lesson_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
+Params | Value | Description
+------ | ---- | ------
+`courseId` : string | `565dc986f343e1e84b5849a6` | Id from course.
+`lessonId` : string | `565f2b4bf87945e16120286c` | Id from lesson.
+
+***Response***
+
+```
+  {
+      "_id": "5670bc788d5772ef1622f4ae",
+      "firstName": "Ryan",
+      "lastName": "Christiani",
+      "email": "ryan@test.com",
+      "admin": true,
+      "first_sign_up": true,
+      "instructor": true,
+      "favorites": {
+        "565dc986f343e1e84b5849a6": {
+          "lessons": [
+            {
+              "topics": [],
+              "created_at": 1449077579332,
+              "title": "Course add lesson",
+              "_id": "565f2b4bf87945e16120286c"
+            }
+          ]
+        }
+      },
+      "courses": []
+}
+```
+
+***
+
+
+###`/v1/user/course/:courseId/lesson/:lessonId/favorite`
+<strong>DELETE</strong> _Remove favourite lesson_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
+Params | Value | Description
+------ | ---- | ------
+`courseId` : string | `565dc986f343e1e84b5849a6` | Id from course.
+`lessonId` : string | `565f2b4bf87945e16120286c` | Id from lesson.
+
+***Response***
+
+```
+  {
+      "_id": "5670bc788d5772ef1622f4ae",
+      "firstName": "Ryan",
+      "lastName": "Christiani",
+      "email": "ryan@test.com",
+      "admin": true,
+      "first_sign_up": true,
+      "instructor": true,
+      "favorites": {
+        "565dc986f343e1e84b5849a6": {
+          "lessons": []
+        }
+      },
+      "courses": []
+}
+```
