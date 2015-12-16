@@ -17,7 +17,9 @@ All routes require you to be authorized. Make a `GET` request to `/v1/user/authe
     created_at: Number,
     created_by: String,
     updated_at: Number,
-    updated_by: String
+    updated_by: String,
+    start_date: Number,
+    end_date: Number
 }
 ```
 
