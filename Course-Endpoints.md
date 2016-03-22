@@ -273,6 +273,9 @@ Params | Value | Description
 	}
 }
 ```
+
+If there are sections in the course, changing the order of the section will update that order in the API.
+
 ***
 
 ###`/v1/course/:id`
