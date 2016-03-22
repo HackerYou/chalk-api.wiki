@@ -35,7 +35,7 @@ Query | Value | Description
 ***Response***
 ```
 {
-        "totalCount": 3,
+    "totalCount": 3,
 	"topic": [
     	        {
 			"_id": "565380b92185c27c0220a488",
