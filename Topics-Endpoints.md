@@ -26,6 +26,12 @@ Headers | Value | Description
 ------ | ---- | ------
 `x-access-token` : string | `token` | Token received from authentication.
 
+Query | Value | Description
+------ | ---- | ------
+`limit` : number | default is all | Number of topics you want to return.
+`offset` : number | default is 0 | Number of topics you would like to skip.
+
+
 ***Response***
 ```
 {
