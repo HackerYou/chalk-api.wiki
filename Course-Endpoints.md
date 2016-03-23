@@ -335,6 +335,49 @@ Params | Value | Description
     } 
 }
 ```
+***
+
+###`/v1/course/:sectionId`
+<strong>GET</strong> _Get a section_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
+Params | Value | Description
+------ | ---- | ------
+`sectionId` : string | `565dcb8bee51bf925b6d6d5f` | ID from section
+
+***Response***
+
+```
+{ 
+	section: { 
+		lessons: [ 
+			{ 
+				topics: [],
+				revisions: [],
+				__v: 0,
+				created_at: 1458699468789,
+				title: 'Course add lesson 1',
+				_id: 56f1fccc5616faf91fa860c4 
+			},
+			{ 
+				topics: [],
+			  	revisions: [],
+			  	__v: 0,
+			  	created_at: 1458699468658,
+			  	title: 'Course add lesson',
+			  	_id: 56f1fccc5616faf91fa860bd 
+			} 
+		],
+		updated_at: 1458699468792,
+		__v: 3,
+		title: 'New section',
+		_id: 56f1fccc5616faf91fa860c0 
+	} 
+}
+```
 
 ***
 
