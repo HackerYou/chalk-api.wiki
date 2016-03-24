@@ -300,4 +300,65 @@ Params | Value | Description
 }
 ```
 
+***
 
+###`/v1/topic/search`
+<strong>GET</strong> _Search topics based on title_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
+Query | Value | Description
+------ | ---- | ------
+`topicId` : string | `Navigation` | Term you are looking for in the title.
+
+
+***Response***
+```
+{ 
+  topics:
+   [ 
+      { 
+        exercises: [ '56f1b08c2c8c3a9e1889f5d1' ],
+        lessons: [],
+        revisions:
+        [ 
+          { exercises: [],
+            lessons: [],
+            revisions: [],
+            __v: 0,
+            created_at: 1458679948489,
+            title: 'Navigation',
+            _id: 56f1b08c2c8c3a9e1889f5d2 
+          } 
+        ],
+        updated_at: 1458679948698,
+        __v: 1,
+        created_at: 1458679948489,
+        title: 'List Navigation',
+        _id: 56f1b08c2c8c3a9e1889f5d2 },
+      { 
+        exercises: [],
+        lessons: [],
+        revisions:
+        [ 
+          { 
+            exercises: [],
+            lessons: [],
+            revisions: [],
+            __v: 0,
+            created_at: 1458831108103,
+            title: 'Navigation',
+            _id: 56f3ff04cea086d13adb211c 
+          } 
+        ],
+        updated_at: 1458831108405,
+        __v: 0,
+        created_at: 1458831108103,
+        title: 'Wordpress Navigation',
+        _id: 56f3ff04cea086d13adb211c 
+      } 
+    ] 
+}
+```
