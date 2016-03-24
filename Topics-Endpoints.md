@@ -311,7 +311,7 @@ Headers | Value | Description
 
 Query | Value | Description
 ------ | ---- | ------
-`topicId` : string | `Navigation` | Term you are looking for in the title.
+`title` : string | `Navigation` | Term you are looking for in the title.
 
 
 ***Response***
