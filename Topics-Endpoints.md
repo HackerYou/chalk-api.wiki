@@ -313,6 +313,7 @@ Query | Value | Description
 ------ | ---- | ------
 `title` : string | `Navigation` | Term you are looking for in the title.
 
+Performs a simple, case insensitive, search based on the `title` key in the topics.
 
 ***Response***
 ```
