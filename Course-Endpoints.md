@@ -337,7 +337,7 @@ Params | Value | Description
 ```
 ***
 
-###`/v1/course/:sectionId`
+###`/v1/course/section/:sectionId`
 <strong>GET</strong> _Get a section_
 
 Headers | Value | Description
@@ -381,7 +381,7 @@ Params | Value | Description
 
 ***
 
-###`/v1/course/:sectionId`
+###`/v1/course/section/:sectionId`
 <strong>PUT</strong> _Update a section_
 
 Headers | Value | Description
