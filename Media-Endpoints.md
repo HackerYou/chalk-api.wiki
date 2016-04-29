@@ -28,7 +28,7 @@ Query | Value | Description
 ***Response***
 ```
 {
-     totalCount: 100,
+    totalCount: 100,
 	media: [ 
 		{ 
 			_id: '565918952bd03ab319518ce5',
