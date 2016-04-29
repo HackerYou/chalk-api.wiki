@@ -19,9 +19,16 @@ Headers | Value | Description
 ------ | ---- | ------
 `x-access-token` : string | `token` | Token received from authentication.
 
+Query | Value | Description
+------ | ---- | ------
+`limit` : number | defaults to 0(all) | A the number of items you want returned
+`offset` :  number | defaults to 0 | Offset number, used for parination
+
+
 ***Response***
 ```
 {
+        totalCount: 100,
 	media: [ 
 		{ 
 			_id: '565918952bd03ab319518ce5',
