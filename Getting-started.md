@@ -10,11 +10,7 @@ module.exports = {
     aws_bucket: String,
     aws_access_key_id: String,
     aws_secret_access_key: String,
-    mandrill_key : 'v_5xaGFMNAoL7VAByg_kng',
-    mandrill_template: {
-        sign_up: '',
-        forgot_password: '' 
-    }
+    sendGridKey: String,
 };
 ```
 
@@ -22,11 +18,11 @@ module.exports = {
 * `aws_bucket`: Name of your AWS S3 bucket.
 * `aws_access_key_id`: AWS access key.
 * `aws_secret_access_key`: AWS secret key.
-* `mandrill_key`: Mandrill API Key.
-* `mandrill_template.sign_up`: Template name for your signup email.
-* `mandrill_template.forgot_password`: Template name for forgot password email.
+* `sendGridKey` : Your Sendgrid API Key
 
 AWS is used to upload exercise files and images, these can later be managed from the media endpoints.
+
+SendGrid currently the sendgrid templates are hardcoded, in a future release this will be abstracted for more customization.
 
 ##Authentication
 All routes (except `/v1/user/authenticate`) require you to be authorized. Make a `GET` request to `/v1/user/authenticate` to get your token. Every authenticated route requires a `x-access-token` header with your token sent.
