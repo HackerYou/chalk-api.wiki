@@ -47,3 +47,27 @@ Headers | Value | Description
   ]
 }
 ```
+
+***
+
+###`/v2/question/:id`
+<strong>GET</strong> _Return single question_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
+Params | Value | Description
+------ | ----- | ----------
+`id`   | string |ID for question that you want to get.
+
+***Response***
+
+```
+{
+  "question": {
+    title: "Sample Question",
+    //...
+  }
+}
+```
