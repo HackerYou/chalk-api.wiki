@@ -4,22 +4,22 @@ All routes require you to be authorized. Make a `GET` request to `/v1/user/authe
 ####Available Fields
 ```
 {
-   type: 'string',
-   category: 'string',
-   difficulty: 'string',
-   body: 'string',
-   multiAnswer: 'string',
-   multiChoice: [{
+  type: 'string',
+  category: 'string',
+  difficulty: 'string',
+  body: 'string',
+  multiAnswer: 'string',
+  multiChoice: [{
     label: 'string',
     value: 'string'
-   }],
-   unitTest: 'string',
-   codeBody: 'string'
-   title: String,
-   created_at: Number,
-   created_by: String,
-   updated_at: Number,
-   updated_by: String
+  }],
+  unitTest: 'string',
+  codeBody: 'string'
+  title: String,
+  created_at: Number,
+  created_by: String,
+  updated_at: Number,
+  updated_by: String
 }
 ```
 
@@ -59,7 +59,7 @@ Headers | Value | Description
 
 Params | Value | Description
 ------ | ----- | ----------
-`id` : sstring   | `564a449a2e55ee5430afb12d` |ID for question that you want to get.
+`id` : string   | `564a449a2e55ee5430afb12d` |ID for question that you want to get.
 
 ***Response***
 
@@ -108,4 +108,26 @@ Headers | Value | Description
 }
 ```
 
+***
 
+
+###`/v2/question/:id`
+<strong>DELETE</strong> _Delete a question_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
+
+Params | Value | Description
+------ | ---- | ------
+`id` : string | `564a449a2e55ee5430afb12d` | ID for the question you want to remove
+
+
+***Response***
+
+```
+{
+  "question": null
+}
+```
