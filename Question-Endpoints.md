@@ -10,8 +10,8 @@ All routes require you to be authorized. Make a `GET` request to `/v1/user/authe
    body: 'string',
    multiAnswer: 'string',
    multiChoice: [{
-	label: 'string',
-	value: 'string'
+    label: 'string',
+    value: 'string'
    }],
    unitTest: 'string',
    codeBody: 'string'
@@ -59,7 +59,7 @@ Headers | Value | Description
 
 Params | Value | Description
 ------ | ----- | ----------
-`id`   | string |ID for question that you want to get.
+`id` : sstring   | `564a449a2e55ee5430afb12d` |ID for question that you want to get.
 
 ***Response***
 
@@ -71,3 +71,41 @@ Params | Value | Description
   }
 }
 ```
+
+***
+
+
+###`/v2/question`
+<strong>POST</strong> _Create a new question_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
+
+***Request***
+
+```
+{
+  {
+    title: "Sample Question",
+    type: "Multiple Choice",
+    //...
+  }
+}
+```
+
+***Response***
+
+```
+{
+  "question": {
+    _id: 
+    title: "Sample Question",
+    type: "Multiple Choice",
+    //...
+  }
+}
+```
+
+
