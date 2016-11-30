@@ -112,6 +112,49 @@ Headers | Value | Description
 
 
 ###`/v2/question/:id`
+<strong>PUT</strong> _Update a question_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
+
+Params | Value | Description
+------ | ----- | ----------
+`id` : string   | `564a449a2e55ee5430afb12d` |ID for question that you want to update.
+
+**Send back the object with the updated fields**
+
+***Request***
+
+```
+{
+  {
+    title: "Sample Question Updated",
+    type: "Multiple Choice",
+    //...
+  }
+}
+```
+
+***Response***
+
+```
+{
+  "question": {
+    _id: 
+    title: "Sample Question Updated",
+    type: "Multiple Choice",
+    //...
+  }
+}
+```
+
+
+***
+
+
+###`/v2/question/:id`
 <strong>DELETE</strong> _Delete a question_
 
 Headers | Value | Description
