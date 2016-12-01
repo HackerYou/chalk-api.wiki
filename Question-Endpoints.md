@@ -34,7 +34,7 @@ All routes require you to be authorized. Make a `GET` request to `/v1/user/authe
 - React
 
 
-###`/v2/question`
+###`/v2/questions`
 <strong>GET</strong> _Return all questions_
 
 Headers | Value | Description
@@ -61,7 +61,7 @@ Headers | Value | Description
 
 ***
 
-###`/v2/question/:id`
+###`/v2/questions/:id`
 <strong>GET</strong> _Return single question_
 
 Headers | Value | Description
@@ -86,7 +86,7 @@ Params | Value | Description
 ***
 
 
-###`/v2/question`
+###`/v2/questions`
 <strong>POST</strong> _Create a new question_
 
 Headers | Value | Description
@@ -122,7 +122,7 @@ Headers | Value | Description
 ***
 
 
-###`/v2/question/:id`
+###`/v2/questions/:id`
 <strong>PUT</strong> _Update a question_
 
 Headers | Value | Description
@@ -165,7 +165,7 @@ Params | Value | Description
 ***
 
 
-###`/v2/question/:id`
+###`/v2/questions/:id`
 <strong>DELETE</strong> _Delete a question_
 
 Headers | Value | Description
@@ -183,6 +183,6 @@ _If the question being deleted is of `type: "Code"` it will also delete the test
 
 ```
 {
-  "question": null
+  "success" : true
 }
 ```
