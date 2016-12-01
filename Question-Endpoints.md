@@ -14,7 +14,6 @@ All routes require you to be authorized. Make a `GET` request to `/v1/user/authe
     value: 'string'
   }],
   unitTest: 'string',
-  codeBody: 'string'
   title: String,
   created_at: Number,
   created_by: String,
@@ -22,6 +21,18 @@ All routes require you to be authorized. Make a `GET` request to `/v1/user/authe
   updated_by: String
 }
 ```
+
+
+###Types
+- Multiple Choice
+- Code
+
+###Categories
+- HTML
+- CSS
+- JavaScript
+- React
+
 
 ###`/v2/question`
 <strong>GET</strong> _Return all questions_
@@ -166,6 +177,7 @@ Params | Value | Description
 ------ | ---- | ------
 `id` : string | `564a449a2e55ee5430afb12d` | ID for the question you want to remove
 
+_If the question being deleted is of `type: "Code"` it will also delete the test file associated with it._
 
 ***Response***
 
