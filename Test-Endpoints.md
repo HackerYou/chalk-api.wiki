@@ -176,3 +176,62 @@ Params | Value | Description
 ```
 
 ***
+
+###`/v2/tests/:id/question`
+<strong>DELETE</strong> _Remove a question from a test_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
+Params | Value | Description
+------ | ----- | ----------
+`id` : string   | `58488c6410658216a3d7ff77` |ID for test that you want to remove.
+
+***Request***
+
+```
+{
+  "questionId": "564a449a2e55ee5430afb12d",
+}
+```
+
+***Response***
+
+```
+{ test:
+  { 
+    _id: '58488c6410658216a3d7ff77',
+    title: 'Test added to a course Updated',
+    created_at: 1481149540735,
+    created_by: '58458e32044f593aff3071bc',
+    __v: 0,
+    course: '583d9f009a28f634e40e1d46',
+    questions: [] 
+  } 
+}
+```
+
+
+***
+
+###`/v2/tests/:id`
+<strong>DELETE</strong> _Remove a test by id_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
+Params | Value | Description
+------ | ----- | ----------
+`id` : string   | `58488c6410658216a3d7ff77` |ID for test that you want to update.
+
+***Response***
+
+```
+{ 
+  test: null
+}
+```
+
+***
