@@ -177,6 +177,106 @@ Params | Value | Description
 
 ***
 
+###`/v2/tests/:id/evaluate`
+<strong>POST</strong> _Mark the provided test_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
+Params | Value | Description
+------ | ----- | ----------
+`id` : string   | `58488c6410658216a3d7ff77` |ID for test that you want to evaluate.
+
+***Request***
+
+```
+{
+    userId: "58488cfa2340658213r21ff",
+    answers: [
+      {
+        questionId: "58488cfafasdf78917r21aa",
+        answer: "flexbox"
+      },
+      {
+        questionId: "584853514f809213r21bb",
+        answer: 'function add(a,b){return a + b;}'
+      }
+    ]
+  }
+```
+
+***Response***
+
+
+{"test_results":,"_id":"5852da52650275168f64390c","firstName":"Ryan","lastName":"Christiani","email":"ryan@chalktesttests.js.com","admin":true,"first_sign_up":true,"instructor":true,"__v":1,"tests":["5852da53e36b9e276e8ce33b"],"courses":[]}
+
+```
+{ user:
+  { 
+    test_results: [
+      {
+        "answers":[
+          {
+            "correct":true,
+            "actual":"2",
+            "expected":"2",
+            "type":"Multiple Choice",
+            "id":"585181c1b527849020d5c2f5"
+          },
+          {
+            "correct": {
+              "testResults":[
+                {
+                  "assertionResults":[
+                    {
+                      "failureMessages":[],
+                      "title":"should add 1 and 2 and return 3",
+                      "status":"passed"
+                    }
+                  ],
+                  "endTime":1481824852348,
+                  "startTime":1481824852281,
+                  "status":"passed",
+                  "summary":"",
+                  "name":"/Users/ryanchristiani/Sites/HackerYou/chalk-api/testCenter/test_1481824851400.js",
+                  "message":""
+                }
+              ],
+              "success":true,
+              "startTime":1481824851817,
+              "numTotalTests":1,
+              "numTotalTestSuites":1,
+              "numRuntimeErrorTestSuites":0,
+              "numPendingTests":0,
+              "numPassedTests":1,
+              "numFailedTests":0
+            },
+            "actual":"function add(a,b){return a + b;}",
+            "type":"Code",
+            "id":"5852da53e36b9e276e8ce33c"
+          }
+        ],
+        "id":"5852da53e36b9e276e8ce33b"
+      }
+    ],
+    _id: '5852d9fe447044168f261f96',
+    firstName: 'Ryan',
+    lastName: 'Christiani',
+    email: 'ryan@chalktesttests.js.com',
+    admin: true,
+    first_sign_up: true,
+    instructor: true,
+    __v: 1,
+    tests: [ '5852d9fee36b9e276e8ce32b' ],
+    courses: []
+  } 
+}
+```
+
+
+***
+
 ###`/v2/tests/:id/question`
 <strong>DELETE</strong> _Remove a question from a test_
 

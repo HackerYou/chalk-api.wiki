@@ -140,11 +140,9 @@ Params | Value | Description
 
 ```
 {
-  {
-    title: "Sample Question Updated",
-    type: "Multiple Choice",
-    //...
-  }
+  title: "Sample Question Updated",
+  type: "Multiple Choice",
+  //...
 }
 ```
 
@@ -157,6 +155,64 @@ Params | Value | Description
     title: "Sample Question Updated",
     type: "Multiple Choice",
     //...
+  }
+}
+```
+
+***
+
+###`/v2/questions/:id/dryrun`
+<strong>POST</strong> _Check your code answer against the unit test_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
+
+Params | Value | Description
+------ | ----- | ----------
+`id` : string   | `564a449a2e55ee5430afb12d` |ID for question that you want to check.
+
+Sending the code from your answer to the API it will check it against the supplied unit test and return a JSON object of the results.
+
+***Request***
+
+```
+{
+  "answer": "function add(a,b) {return a + b}"
+}
+```
+
+***Response***
+
+```
+{
+  "results": {
+    "numFailedTests": 0,
+    "numPassedTests": 1,
+    "numPendingTests": 0,
+    "numRuntimeErrorTestSuites": 0,
+    "numTotalTestSuites": 1,
+    "numTotalTests": 1,
+    "startTime": 1481824081480,
+    "success": true,
+    "testResults": [
+      {
+        "message": "",
+        "name": "/Users/ryanchristiani/Sites/HackerYou/chalk-api/testCenter/test_1481824080966.js",
+        "summary": "",
+        "status": "passed",
+        "startTime": 1481824081944,
+        "endTime": 1481824082001,
+        "assertionResults": [
+          {
+            "status": "passed",
+            "title": "should add 1 and 2 and return 3",
+            "failureMessages": []
+          }
+        ]
+      }
+    ]
   }
 }
 ```
