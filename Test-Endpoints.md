@@ -207,10 +207,7 @@ Params | Value | Description
 ```
 
 ***Response***
-
-
-{"test_results":,"_id":"5852da52650275168f64390c","firstName":"Ryan","lastName":"Christiani","email":"ryan@chalktesttests.js.com","admin":true,"first_sign_up":true,"instructor":true,"__v":1,"tests":["5852da53e36b9e276e8ce33b"],"courses":[]}
-
+  
 ```
 { user:
   { 
@@ -330,7 +327,7 @@ Params | Value | Description
 
 ```
 { 
-  test: null
+  success: true
 }
 ```
 
