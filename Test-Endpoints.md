@@ -105,6 +105,40 @@ _The `courseId` is used to assign the test to a the course it should live on_
 ***
 
 
+###`/v2/tests/:id/user`
+<strong>PUT</strong> _Add a user to a test_
+
+Headers | Value | Description
+------ | ---- | ------
+`x-access-token` : string | `token` | Token received from authentication.
+
+Params | Value | Description
+------ | ----- | ----------
+`id` : string   | `564a449a2e55ee5430afb12d` | ID for test that you want to update.
+
+***Request***
+
+```
+{
+  "userId" : "564a449a2e5527a8ff12"
+} 
+```
+
+***Response***
+
+```
+{
+  "test": {
+    "title": "HTML/CSS Test Updated Title",
+    //...
+  }
+}
+```
+
+
+***
+
+
 ###`/v2/tests/:id`
 <strong>PUT</strong> _Update specific test_
 
