@@ -1,4 +1,4 @@
-####Available Fields
+#### Available Fields
 ```
 {	
     admin: Boolean,
@@ -14,7 +14,7 @@
 }
 ```
 
-###`/v1/user/authenticate`
+### `/v1/user/authenticate`
 <strong>GET</strong> _Authenticate user id and return token_
 
 Query | Value | Description
