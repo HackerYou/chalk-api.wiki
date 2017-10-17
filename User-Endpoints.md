@@ -64,7 +64,7 @@ Headers | Value | Description
 
 ```
 {
-    email: 'test@test.com'
+    emails: 'test@test.com'
 }
 ```
 
@@ -72,7 +72,7 @@ Also supports a common separated list or emails
 
 ```
 {
-    email: 'test@test.com,example@test.com,email@test.com`
+    emails: 'test@test.com,example@test.com,email@test.com`
 }
 ```
 
