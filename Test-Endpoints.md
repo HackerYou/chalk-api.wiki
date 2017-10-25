@@ -1,7 +1,7 @@
-##Authentication
+## Authentication
 All routes require you to be authorized. Make a `GET` request to `/v1/user/authenticate` to get your token. Every authenticated route requires a `x-access-token` header with your token sent.
 
-####Available Fields
+#### Available Fields
 ```
 {
   questions: [QuestionIds],
@@ -15,7 +15,7 @@ All routes require you to be authorized. Make a `GET` request to `/v1/user/authe
 ```
 
 
-###`/v2/tests`
+### `/v2/tests`
 <strong>GET</strong> _Return all tests_
 
 Headers | Value | Description
@@ -42,7 +42,7 @@ Headers | Value | Description
 
 ***
 
-###`/v2/tests/:id`
+### `/v2/tests/:id`
 <strong>GET</strong> _Return test by id_
 
 Headers | Value | Description
@@ -66,7 +66,7 @@ Params | Value | Description
 ***
 
 
-###`/v2/tests`
+### `/v2/tests`
 <strong>POST</strong> _Create a test_
 
 Headers | Value | Description
@@ -105,7 +105,7 @@ _The `courseId` is used to assign the test to a the course it should live on_
 ***
 
 
-###`/v2/tests/:id/user`
+### `/v2/tests/:id/user`
 <strong>PUT</strong> _Add a user to a test_
 
 Headers | Value | Description
@@ -139,7 +139,7 @@ Params | Value | Description
 ***
 
 
-###`/v2/tests/:id`
+### `/v2/tests/:id`
 <strong>PUT</strong> _Update specific test_
 
 Headers | Value | Description
@@ -172,7 +172,7 @@ Params | Value | Description
 
 ***
 
-###`/v2/tests/:id/question`
+### `/v2/tests/:id/question`
 <strong>PUT</strong> _Add a new question to a test_
 
 Headers | Value | Description
@@ -211,7 +211,7 @@ Params | Value | Description
 
 ***
 
-###`/v2/tests/:id/evaluate`
+### `/v2/tests/:id/evaluate`
 <strong>POST</strong> _Mark the provided test_
 
 Headers | Value | Description
@@ -289,7 +289,7 @@ Params | Value | Description
 
 ***
 
-###`/v2/tests/:id/question`
+### `/v2/tests/:id/question`
 <strong>DELETE</strong> _Remove a question from a test_
 
 Headers | Value | Description
@@ -327,7 +327,7 @@ Params | Value | Description
 
 ***
 
-###`/v2/tests/:id`
+### `/v2/tests/:id`
 <strong>DELETE</strong> _Remove a test by id_
 
 Headers | Value | Description
